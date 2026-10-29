@@ -1,7 +1,1 @@
-{
-"version": 3,
-"mappings": "AAAA,SAAU,CACR,OAAO,CAAE,gBAAe,CAE1B,0BAA2B,CACzB,OAAO,CAAE,eAAe",
-"sources": ["../../themes/basic.scss"],
-"names": [],
-"file": "basic.css"
-}
+{"version":3,"sourceRoot":"","sources":["../../themes/basic.scss"],"names":[],"mappings":"AAAA,UACE,yBAEF,2BACE","file":"basic.css"}

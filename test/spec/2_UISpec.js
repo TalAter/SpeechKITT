@@ -9,7 +9,7 @@
 
   });
 
-  describe('SpeechKITT.hide', function() {
+  describe('SpeechKITT.hide before render', function() {
     it('should throw error if called before render was called', function () {
       expect(getWrappers()).toHaveLength(0);
       expect(function() {
@@ -19,7 +19,7 @@
     });
   });
 
-  describe('SpeechKITT.show', function() {
+  describe('SpeechKITT.show before render', function() {
     it('should throw error if called before render was called', function () {
       expect(getWrappers()).toHaveLength(0);
       expect(function() {

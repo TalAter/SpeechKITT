@@ -25,18 +25,36 @@
   "author": "Tal Ater <tal@talater.com> (https://www.talater.com/)",
   "main": "speechkitt.js",
   "scripts": {
-    "test": "grunt test"
+    "test": "grunt test",
+    "build": "grunt build",
+    "lint": "eslint .",
+    "docs": "grunt markdox",
+    "watch": "node --watch --watch-path=src --watch-path=test/spec --watch-path=test/vendor --watch-path=test/helper_functions.js --watch-path=test/matchers.js --watch-path=test/init_corti.js --watch-path=test/reporter.js --watch-path=test/SpecRunner.html --watch-path=themes scripts/watch.cjs",
+    "test:dist": "node scripts/test.cjs --dist"
   },
   "devDependencies": {
-    "async": "^2.6.2",
-    "grunt": "^1.0.4",
-    "grunt-cli": "^1.3.2",
-    "grunt-contrib-jasmine": "^1.2.0",
-    "grunt-contrib-jshint": "^2.1.0",
-    "grunt-contrib-sass": "^1.0.0",
-    "grunt-contrib-uglify": "^4.0.1",
-    "grunt-contrib-watch": "^1.1.0",
-    "grunt-markdox": "^1.2.1",
-    "grunt-template-jasmine-istanbul": "^0.5.0"
-  }
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.13.0",
+    "globals": "^17.13.0",
+    "grunt": "^1.6.3",
+    "grunt-cli": "^1.5.0",
+    "grunt-contrib-uglify": "^5.2.2",
+    "istanbul-lib-coverage": "^3.2.2",
+    "istanbul-lib-instrument": "^6.0.3",
+    "istanbul-lib-report": "^3.0.1",
+    "istanbul-reports": "^3.2.0",
+    "jasmine-core": "^7.0.2",
+    "jquery": "^4.0.0",
+    "jsdoc-to-markdown": "^9.1.3",
+    "playwright": "^1.64.1",
+    "sass": "^1.106.1"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.13.0 || >=24",
+      "onFail": "error"
+    }
+  },
+  "packageManager": "pnpm@12.14.0"
 }
